@@ -1,0 +1,58 @@
+.card {
+  border: none;
+  border-radius: 5px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  overflow: hidden;
+  background: #fff;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+}
+
+.image-container {
+  height: 220px;
+  background-color: #f8f9fa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* Jeśli w środku shop-item-image jest tag <img>, wymuś na nim proporcje: */
+::ng-deep shop-item-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* Pokaże cały telefon bez ucinania */
+}
+
+.card-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.price-section {
+  border-top: 1px solid #eee;
+  padding-top: 10px;
+  font-weight: bold;
+  color: #28a745; /* Zielony kolor ceny */
+}
+
+.item-card {
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.item-card:hover {
+  transform: translateY(-8px); /* Karta lekko się unosi */
+  box-shadow: 0 10px 20px rgba(0,0,0,0.12) !important;
+}
+
+/* Opcjonalnie: zmiana koloru tytułu przy najechaniu na kartę */
+.item-card:hover .card-title {
+  color: #0056b3 !important;
+}

@@ -1,0 +1,7 @@
+<div class="price-container d-flex align-items-center justify-content-between" *ngIf="price">
+  <button class="btn btn-primary btn-sm">Kup teraz</button>
+
+  <span class="price">
+    {{ price | number:'1.0-0' }} PLN
+</span>
+</div>

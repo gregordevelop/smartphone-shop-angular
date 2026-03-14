@@ -1,0 +1,9 @@
+:host {
+  display: block;
+  width: 100%;
+  height: 220px; /* Ustawiamy stałą wysokość dla wszystkich zdjęć */
+  overflow: hidden;
+  background-color: #f8f9fa; /* Jasne tło dla zdjęć z przezroczystością */
+}
+
+

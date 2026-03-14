@@ -1,0 +1,25 @@
+.nav-link {
+  transition: color 0.3s ease;
+  position: relative;
+}
+
+.nav-link.active {
+  color: #0d6efd !important;
+}
+
+/* Subtelna kreska pod aktywnym linkiem */
+.nav-link.active::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 15%;
+  width: 70%;
+  height: 2px;
+  background-color: #0d6efd;
+  border-radius: 2px;
+}
+
+.navbar {
+  backdrop-filter: blur(10px); /* Efekt rozmycia, jeśli tło byłoby lekko przeźroczyste */
+  background-color: rgba(255, 255, 255, 0.95) !important;
+}

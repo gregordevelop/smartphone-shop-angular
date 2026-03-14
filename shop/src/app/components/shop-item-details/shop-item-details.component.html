@@ -1,0 +1,45 @@
+<div class="container mt-5">
+  <div class="card shadow-lg border-0 overflow-hidden">
+    <div class="row g-0">
+
+      <div class="col-md-6 bg-light d-flex align-items-center justify-content-center p-4">
+        <img [src]="image" class="img-fluid rounded" style="max-height: 450px; object-fit: contain;" alt="product image">
+      </div>
+
+      <div class="col-md-6 p-5 d-flex flex-column justify-content-center">
+        <nav aria-label="breadcrumb" class="mb-3">
+          <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a routerLink="/shop" class="text-decoration-none">Sklep</a></li>
+            <li class="breadcrumb-item active small">{{ title }}</li>
+          </ol>
+        </nav>
+
+        <h1 class="h2 fw-bold mb-2 text-dark">{{ title }}</h1>
+
+        <h2 class="h5 text-muted mb-4 fw-normal">{{ text }}</h2>
+
+        <p class="text-secondary mb-5" style="line-height: 1.6; font-size: 1.1rem;">
+          {{ details }}
+        </p>
+
+        <div class="d-flex align-items-center gap-4 mt-auto">
+          <div class="flex-grow-1 d-grid">
+            <button class="btn btn-primary btn-lg px-4 py-3 fw-bold shadow-sm rounded-pill">
+              <i class="bi bi-cart-plus me-2"></i> Kup Teraz
+            </button>
+          </div>
+          <div>
+            <span class="fs-3 fw-bold text-primary">{{ price | number:'1.0-0' }} PLN</span>
+          </div>
+        </div>
+
+        <div class="mt-4 border-top pt-3" *ngIf="isAuthenticated()">
+          <button class="btn btn-link text-danger p-0 text-decoration-none" (click)="deletePost()" routerLink="/">
+            <i class="bi bi-trash"></i> Usuń ofertę z bazy
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>

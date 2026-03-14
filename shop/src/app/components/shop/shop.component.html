@@ -1,0 +1,13 @@
+<div class="shop-container">
+
+  <shop-item
+    *ngFor="let item of items | filter:filterText"
+    [title]="item.title"
+    [image]="item.image"
+    [text]="item.text"
+    [price]="item.price"
+    [details]="item.details"
+    [id]="item.id">
+  </shop-item>
+</div>
+

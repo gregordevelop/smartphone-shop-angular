@@ -1,0 +1,66 @@
+<div class="container mt-5">
+  <div class="row justify-content-center">
+    <div class="col-md-8">
+      <div class="card shadow-lg border-0 rounded-4">
+        <div class="card-body p-5">
+          <h1 class="text-center fw-bold mb-4">
+            <i class="bi bi-plus-circle text-primary me-2"></i>Dodaj nowy produkt
+          </h1>
+
+          <form (ngSubmit)="addPost()">
+            <div class="mb-3">
+              <label class="form-label fw-bold">Nazwa produktu (Title)</label>
+              <div class="input-group shadow-sm">
+                <span class="input-group-text bg-white border-end-0"><i class="bi bi-tag text-muted"></i></span>
+                <input [(ngModel)]="post.title" type="text" class="form-control border-start-0 ps-0"
+                       name="title" placeholder="np. Apple iPhone 15 Pro" required>
+              </div>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label fw-bold">Krótki opis (Text)</label>
+              <div class="input-group shadow-sm">
+                <span class="input-group-text bg-white border-end-0"><i class="bi bi-card-text text-muted"></i></span>
+                <input [(ngModel)]="post.text" type="text" class="form-control border-start-0 ps-0"
+                       name="text" placeholder="np. Tytanowa konstrukcja i procesor A17 Pro" required>
+              </div>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label fw-bold">Cena (PLN)</label>
+              <div class="input-group shadow-sm">
+                <span class="input-group-text bg-white border-end-0"><i class="bi bi-currency-dollar text-muted"></i></span>
+                <input [(ngModel)]="post.price" type="number" class="form-control border-start-0 ps-0"
+                       name="price" placeholder="np. 5999" required>
+              </div>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label fw-bold">Pełna specyfikacja (Details)</label>
+              <textarea [(ngModel)]="post.details" class="form-control shadow-sm"
+                        name="details" rows="5" placeholder="Wpisz tutaj szczegóły techniczne produktu..." required></textarea>
+            </div>
+
+            <div class="mb-4">
+              <label class="form-label fw-bold">URL do zdjęcia (Image)</label>
+              <div class="input-group shadow-sm">
+                <span class="input-group-text bg-white border-end-0"><i class="bi bi-image text-muted"></i></span>
+                <input [(ngModel)]="post.image" type="text" class="form-control border-start-0 ps-0"
+                       name="image" placeholder="Link do zdjęcia (Unsplash lub inny)">
+              </div>
+            </div>
+
+            <div class="d-grid gap-2">
+              <button type="submit" class="btn btn-primary btn-lg fw-bold py-3 rounded-pill shadow-sm">
+                <i class="bi bi-check-circle me-2"></i>Opublikuj ofertę
+              </button>
+              <button type="button" class="btn btn-link text-decoration-none" routerLink="/shop">
+                Anuluj i wróć
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

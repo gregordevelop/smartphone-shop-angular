@@ -1,0 +1,11 @@
+.price {
+  font-size: 1.4rem; /* Nieco większa */
+  font-weight: 800;   /* Extra bold */
+  color: #1a1a1a;     /* Prawie czarny - bardziej kontrastowy */
+  margin: 10px 0;
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+}
+
+

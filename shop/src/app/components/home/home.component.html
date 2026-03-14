@@ -1,0 +1,35 @@
+<div class="hero-section d-flex align-items-center">
+  <div class="container text-center text-white">
+    <h1 class="display-3 fw-bold mb-3">Witaj w Smart-Fon Shop</h1>
+    <p class="lead mb-5">Najnowsza technologia w zasięgu Twojej ręki. iPhone, Samsung, Pixel – wszystko w jednym miejscu.</p>
+
+    <div class="d-grid gap-3 d-sm-flex justify-content-sm-center">
+      <button class="btn btn-primary btn-lg px-5 py-3 fw-bold" [routerLink]="['/shop']">
+        Przejdź do oferty
+      </button>
+      <button *ngIf="!isLoggedIn" class="btn btn-outline-light btn-lg px-5 py-3" [routerLink]="['/login']">
+        Zaloguj się
+      </button>
+    </div>
+  </div>
+</div>
+
+<div class="container py-5">
+  <div class="row text-center">
+    <div class="col-md-4">
+      <i class="bi bi-truck fs-1 text-primary"></i>
+      <h3>Szybka dostawa</h3>
+      <p>Wysyłka w 24h od zamówienia.</p>
+    </div>
+    <div class="col-md-4">
+      <i class="bi bi-shield-check fs-1 text-primary"></i>
+      <h3>Gwarancja 24m</h3>
+      <p>Pełne wsparcie producenta.</p>
+    </div>
+    <div class="col-md-4">
+      <i class="bi bi-cash-stack fs-1 text-primary"></i>
+      <h3>Najlepsze ceny</h3>
+      <p>Konkurencyjne ceny na rynku.</p>
+    </div>
+  </div>
+</div>
