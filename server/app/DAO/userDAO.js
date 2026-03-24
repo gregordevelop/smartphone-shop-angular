@@ -16,11 +16,10 @@ const userRoles = [userRole.admin, userRole.user];
 
 const userSchema = new mongoose.Schema({
   email: { type: String, required: true, unique: true },
-  name: { type: String, required: true, unique: true },
+  name: { type: String, required: true, unique: false},
   role: { type: String, enum: userRoles, default: userRole.user, required: false },
-  active: { type: Boolean, default: true, required: false },
-  isAdmin: { type: Boolean, default: false, required: false }
-}, {
+  active: { type: Boolean, default: true, required: false }},
+{
   collection: 'user'
 });
 
