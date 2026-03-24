@@ -9,7 +9,7 @@ export class ShopItemComponent {
   @Input() title: string = '';
   @Input() image: string = '';
   @Input() text: string = '';
-  @Input() price: number = 0; // Upewnij się, że to number!
+  @Input() price: number = 0;
   @Input() details: string = '';
   @Input() id: string = '';
 }
