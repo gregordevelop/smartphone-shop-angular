@@ -1,13 +1,11 @@
-# Nazwa kursu
-Testowanie i jakość oprogramowania
 # Autor
-Grzegorz Tokarz, nr indeksu: 34696 
+Grzegorz Tokarz
 # Temat projektu
 Sklep ze smartfonami
 # Opis projektu
 Sklep internetowy, w którym będzie można przeszukwiać produkty. Każdy użytkownik ma dostęp do sklepu ze smartfonami i może przeglądać sobie te produkty, które go interesują. Ma do tego przeglądarkę, w której może wpisywać interesujące go nazwy. Tylko administrator ma mozliwość zalogowania się i dodawaniu produktów z danymi login: `admin`  hasło: `admin`
 * Strona główna
-  ![Strona glówna](https://cdn.discordapp.com/attachments/778993722037764140/1195781112098734150/Zrzut_ekranu_2024-01-13_140654.png?ex=65b53cf1&is=65a2c7f1&hm=857b1c36136075d6642aa1892ca8359293ece2c2aea3f5f1515a835c728f878f&)
+  ![Strona glówna](https://https://gt-portfolio.work/img/smart-shop.png)
 * Panel administratora
   ![Panel administratora](https://cdn.discordapp.com/attachments/778993722037764140/1195781713008279593/Zrzut_ekranu_2024-01-13_140902.png?ex=65b53d80&is=65a2c880&hm=337633d8d51b253a1f0ab1559ff8e5fd7561322f1100dc5ebbabb24a365fbe1b&)
 # Uruchomienie projektu
